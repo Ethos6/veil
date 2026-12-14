@@ -116,6 +116,7 @@
       ],
       "category": "Network;WebBrowser",
       "executableName": "veil",
+      "maintainer": "Ethos 6 <Ethos6@users.noreply.github.com>",
       "synopsis": "Private browser with built-in ad and tracker blocking",
       "mimeTypes": [
         "x-scheme-handler/http",
